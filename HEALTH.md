@@ -1,158 +1,124 @@
-_Checked 2026-11-23 16:48 UTC · 2776 channels · 2663 reachable · **113 unreachable**_
+_Checked 2026-11-30 17:45 UTC · 2034 channels · 1953 reachable · **81 unreachable**_
 
 > Probed from the GitHub runner (US region). Geo-restricted streams may appear dead here but still work from the intended region — verify before removing.
 
 ## Unreachable channels
 
-### English (India) - News (27) (2)
+### English (India) - News (20) (1)
 - ET Now Swadesh ᶠᴴᴰ
-- ET Now ᴴᴰ
 
-### English (Intl) - Comedy (101) (2)
-- Gagsnetwork
-- Starz Comedy ᶠᴴᴰ
+### English (Intl) - Documentary (203) (12)
+- CMAC 2 ᴴᴰ
+- Detroit Channel 22 ᴴᴰ
+- Discovery Asia Taiwan ᶠᴴᴰ
+- GoTraveler ᶠᴴᴰ
+- HCTV Educational Access Channel
+- LA36 ᶠᴴᴰ
+- Midpen Media Center Channel 30 ᴴᴰ
+- Midpen Media Center Channel 75 ᴴᴰ
+- Monroe Community Media Education Channel
+- Outdoor Channel ᶠᴴᴰ
+- RTG TV ᶠᴴᴰ
+- St Lucie Public Schools
 
-### English (Intl) - Crime (29) (1)
-- REAL CRIME APLHA
-
-### English (Intl) - Documentary (268) (9)
-- American Heroes Channel ᴴᴰ
-- Animal Planet ᴴᴰ
-- Destination America ᴴᴰ
-- Docsville
-- Gillette Public Access Television Channel 189
-- Love The Planet [DE]
-- Love The Planet [IT]
-- Okhota i rybalka
-- Reelz Famous & Infamous ᶠᴴᴰ
-
-### English (Intl) - Entertainment (337) (8)
-- Crime + Investigation ᴴᴰ
-- Fuse ᶠᴴᴰ
-- Grit Xtra ᶠᴴᴰ
-- ION TV ᴴᴰ
-- MTV ᶠᴴᴰ
+### English (Intl) - Entertainment (274) (4)
+- Northern Exposure
+- People Are Awesome ᶠᴴᴰ
 - Real Crime
-- TMZ ᴴᴰ
-- Western Time
+- TV Today Janakpur
 
-### English (Intl) - Food & Travel (113) (10)
-- Cooking Channel ᴴᴰ
-- Fashion TV ᶠᴴᴰ
-- Food Network ᴴᴰ
-- Localish ᴴᴰ
-- Million Dollar Listing
-- OWN ᴴᴰ
-- Pet Club TV
+### English (Intl) - Food & Travel (67) (3)
+- FilmRise Food
+- Kaloopy TV ᶠᴴᴰ
 - The Design Network ᶠᴴᴰ
-- Top Chef
-- Travel & More",Gusto TV
 
-### English (Intl) - General (207) (6)
-- ATL 26
-- Azteca Deportes Network LITE 3
-- FGTV
-- Gillette Public Access Television Channel 192
-- Mi Miedo Canal
-- SFGovTV ᴴᴰ
+### English (Intl) - General (198) (15)
+- BPTV
+- CGTV ᴴᴰ
+- CMAC 3 ᴴᴰ
+- COStv ᶠᴴᴰ
+- Capital City Connection Montgomery ᶠᴴᴰ
+- Channel 18 GAC
+- City of Monroe Government Channel
+- CityTV Whittier ᴴᴰ
+- Detroit Channel 10 ᴴᴰ
+- FilmRise Black TV
+- FilmRise Películas Gratis
+- HCTV Government Channel
+- Midpen Media Center Channel 29 ᴴᴰ
+- Misterios sin resolver
+- ÚNICA TV
 
-### English (Intl) - Kids (152) (6)
-- Boomerang ᴴᴰ
-- Cartoon
-- JimJam Europe
+### English (Intl) - Horror (15) (1)
+- American Horrors
+
+### English (Intl) - Kids (114) (5)
+- Disney Junior ᴴᴰ
+- Freeform ᴴᴰ
+- Mona The Vampire
 - Pop Up ᶠᴴᴰ
-- Showtime Family Zone ᴴᴰ
-- Starz Kids & Family ᶠᴴᴰ
+- The Raccoons
 
-### English (Intl) - Movies (336) (18)
-- AMC Europe
-- Cine Paura
-- Cine Thriller
-- Cinemax Classics ᶠᴴᴰ
-- Cinemax Hits ᶠᴴᴰ
-- Cinemax ᴴᴰ
+### English (Intl) - Movies (170) (5)
+- AXN Asia ᶠᴴᴰ
+- Cinecanal ᶠᴴᴰ
 - GREAT! Mystery
-- IFC ᶠᴴᴰ
-- Paramount Network ᶠᴴᴰ
-- Rakuten TV Comedy Movies ᶠᴴᴰ
-- Rakuten TV Drama Movies ᶠᴴᴰ
-- Rakuten TV Family Movies ᶠᴴᴰ
-- SYFY ᴴᴰ
-- Wanted: Dead or Alive ᴴᴰ
-- Wedo Movies Italy
-- wedotv Movies [FI]
-- wedotv Movies [NO]
-- wedotv Movies [SE]
+- HBO Asia ᶠᴴᴰ
+- Nolly Africa ᶠᴴᴰ
 
-### English (Intl) - Music (191) (12)
-- CMT ᴴᴰ
-- Jalwa TV
-- MTV Live ᴴᴰ
-- Metal.Rocks
-- Mezzo Live ᶠᴴᴰ
-- Trace Africa ᶠᴴᴰ
-- Trace Jama ᶠᴴᴰ
-- Trace Mziki ᶠᴴᴰ
-- Trace Naija ᶠᴴᴰ
-- Trace Ngoma ᶠᴴᴰ
-- Trace UK ᶠᴴᴰ
-- VH1 ᶠᴴᴰ
+### English (Intl) - Music (133) (1)
+- Live Music Channel ᶠᴴᴰ
 
-### English (Intl) - News (239) (2)
-- Bloomberg TV ᶠᴴᴰ
-- HLN ᴴᴰ
+### English (Intl) - News (146) (5)
+- AL24 News
+- DHA ᴴᴰ
+- France 24 ᶠᴴᴰ
+- NW Info 2
+- TODAY All Day ᶠᴴᴰ
 
-### English (Intl) - Reality (37) (2)
-- E! ᶠᴴᴰ
-- Hells Kitchen Germany
-
-### English (Intl) - Series (148) (3)
-- Always Funny Videos ᴴᴰ
-- Johnny Carson TV ᴴᴰ
+### English (Intl) - Series (141) (1)
 - Rookie Blue
 
-### English (Intl) - Sports (196) (11)
+### English (Intl) - Sports (119) (4)
 - DAZN 3 ᴴᴰ
-- DAZN Fast
-- DAZN Rise
-- DP World Tour Golf UK
-- Eurosport
-- Formula 1 AntenaPlay
-- NHRA TV ᴴᴰ
-- Setanta Sports 2 Eurasia ᶠᴴᴰ
-- Sky Sports F1 ᴴᴰ
-- Sport 1 Baltic ᶠᴴᴰ
-- Sport 5 ᶠᴴᴰ
+- Eurosport 4K
+- Kozoom TV ᶠᴴᴰ
+- Voyo Events
 
-### Hindi - Documentary (21) (1)
+### Hindi - Documentary (20) (1)
 - Travelxp 4K
 
-### Hindi - Entertainment (48) (3)
+### Hindi - Entertainment (48) (5)
+- Sony Pal
+- Star Utsav
 - Zee Comedy Nation ᶠᴴᴰ
 - Zee Dil Se ᶠᴴᴰ
 - Zee Horror Nights ᶠᴴᴰ
 
 ### Hindi - General (41) (1)
-- Aryan TV National
+- Colors Rishtey
 
-### Hindi - Movies (36) (6)
-- B4U Kadak ᶠᴴᴰ
-- B4U Movies ᶠᴴᴰ
+### Hindi - Kids (10) (1)
+- Sony Yay! ᶠᴴᴰ
+
+### Hindi - Movies (36) (8)
+- Colors Cineplex Bollywood
+- Colors Cineplex Superhits
 - Goldmines 2
 - Goldmines Bollywood
 - Shemaroo Filmi Gaane ᶠᴴᴰ
+- Sony Wah
+- Star Utsav Movies
 - Zee Cine Classic ᶠᴴᴰ
 
-### Hindi - Music (21) (3)
+### Hindi - Music (21) (2)
 - Andy Haryana
-- B4U Music ᶠᴴᴰ
 - Vision Beats ᴴᴰ
 
-### Hindi - News (118) (7)
-- 22Scope News ᶠᴴᴰ
-- Aagaaz Times ᶠᴴᴰ
-- Kashish News ᴴᴰ
-- News India 24x7 ᶠᴴᴰ
+### Hindi - News (117) (6)
+- ATN Samachar ᶠᴴᴰ
+- Bharat Samachar
 - Pratham News
+- Sadhna Plus News ᴴᴰ
 - Sahana News
 - Times Now ᴴᴰ
