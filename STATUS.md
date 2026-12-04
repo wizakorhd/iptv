@@ -1,9 +1,9 @@
 # Status
 
-_Updated: 2026-12-03 02:50 UTC_
+_Updated: 2026-12-04 04:39 UTC_
 
-- **Playlist last refreshed:** 2026-11-24 (8 day(s) ago)
-- **Playlist may be stale** — not rebuilt in 8 days (threshold 7). Streams still play, but channels that died recently may not have been pruned yet.
+- **Playlist last refreshed:** 2026-11-24 (9 day(s) ago)
+- **Playlist may be stale** — not rebuilt in 9 days (threshold 7). Streams still play, but channels that died recently may not have been pruned yet.
 
 The program guide (`guide.xml.gz`) refreshes daily and is independent of the playlist.
 
