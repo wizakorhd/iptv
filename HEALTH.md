@@ -1,40 +1,42 @@
-_Checked 2026-11-30 17:45 UTC · 2034 channels · 1953 reachable · **81 unreachable**_
+_Checked 2026-12-07 17:51 UTC · 2603 channels · 2531 reachable · **72 unreachable**_
 
 > Probed from the GitHub runner (US region). Geo-restricted streams may appear dead here but still work from the intended region — verify before removing.
 
 ## Unreachable channels
 
-### English (India) - News (20) (1)
+### English (India) - News (26) (3)
 - ET Now Swadesh ᶠᴴᴰ
+- ET Now ᴴᴰ
+- Republic Business
 
-### English (Intl) - Documentary (203) (12)
+### English (Intl) - Comedy (86) (2)
+- 80s Sitcom
+- Comedie+ ᶠᴴᴰ
+
+### English (Intl) - Crime (32) (1)
+- REAL CRIME APLHA
+
+### English (Intl) - Documentary (258) (11)
+- BX Arts ᴴᴰ
+- BX Culture ᴴᴰ
 - CMAC 2 ᴴᴰ
 - Detroit Channel 22 ᴴᴰ
-- Discovery Asia Taiwan ᶠᴴᴰ
-- GoTraveler ᶠᴴᴰ
+- Docsville
 - HCTV Educational Access Channel
 - LA36 ᶠᴴᴰ
-- Midpen Media Center Channel 30 ᴴᴰ
-- Midpen Media Center Channel 75 ᴴᴰ
+- Love The Planet [DE]
+- Love The Planet [IT]
 - Monroe Community Media Education Channel
-- Outdoor Channel ᶠᴴᴰ
-- RTG TV ᶠᴴᴰ
 - St Lucie Public Schools
 
-### English (Intl) - Entertainment (274) (4)
-- Northern Exposure
-- People Are Awesome ᶠᴴᴰ
-- Real Crime
-- TV Today Janakpur
+### English (Intl) - Entertainment (304) (1)
+- Western Time
 
-### English (Intl) - Food & Travel (67) (3)
-- FilmRise Food
-- Kaloopy TV ᶠᴴᴰ
-- The Design Network ᶠᴴᴰ
+### English (Intl) - Food & Travel (101) (2)
+- Pet Club TV
+- Travel & More",Gusto TV
 
-### English (Intl) - General (198) (15)
-- BPTV
-- CGTV ᴴᴰ
+### English (Intl) - General (193) (10)
 - CMAC 3 ᴴᴰ
 - COStv ᶠᴴᴰ
 - Capital City Connection Montgomery ᶠᴴᴰ
@@ -42,83 +44,72 @@ _Checked 2026-11-30 17:45 UTC · 2034 channels · 1953 reachable · **81 unreach
 - City of Monroe Government Channel
 - CityTV Whittier ᴴᴰ
 - Detroit Channel 10 ᴴᴰ
-- FilmRise Black TV
-- FilmRise Películas Gratis
 - HCTV Government Channel
-- Midpen Media Center Channel 29 ᴴᴰ
-- Misterios sin resolver
-- ÚNICA TV
+- RCN Noticias
+- Telediario Now
 
-### English (Intl) - Horror (15) (1)
-- American Horrors
+### English (Intl) - Horror (33) (1)
+- Scream TV
 
-### English (Intl) - Kids (114) (5)
-- Disney Junior ᴴᴰ
-- Freeform ᴴᴰ
-- Mona The Vampire
+### English (Intl) - Kids (151) (3)
+- Cartoon
+- Cartoon Network Western Europe ᶠᴴᴰ
 - Pop Up ᶠᴴᴰ
-- The Raccoons
 
-### English (Intl) - Movies (170) (5)
-- AXN Asia ᶠᴴᴰ
-- Cinecanal ᶠᴴᴰ
+### English (Intl) - Movies (297) (10)
+- AXN Asia ᴴᴰ
+- Cine Paura
+- Cine Thriller
+- Free Movies +
 - GREAT! Mystery
-- HBO Asia ᶠᴴᴰ
-- Nolly Africa ᶠᴴᴰ
+- Mega Cine Tv
+- Wedo Movies Italy
+- wedotv Movies [FI]
+- wedotv Movies [NO]
+- wedotv Movies [SE]
 
-### English (Intl) - Music (133) (1)
-- Live Music Channel ᶠᴴᴰ
+### English (Intl) - Music (185) (3)
+- Metal.Rocks
+- Power 101.7 FM ᴴᴰ
+- Vantage Xmas
 
-### English (Intl) - News (146) (5)
-- AL24 News
-- DHA ᴴᴰ
-- France 24 ᶠᴴᴰ
+### English (Intl) - News (241) (5)
+- BX Inform ᶠᴴᴰ
+- France 24 [FR]
+- Le Monde en 24h
 - NW Info 2
-- TODAY All Day ᶠᴴᴰ
+- Payvand TV ᴴᴰ
 
-### English (Intl) - Series (141) (1)
+### English (Intl) - Reality (36) (1)
+- Hells Kitchen Germany
+
+### English (Intl) - Series (137) (2)
 - Rookie Blue
+- TNT Series Latin America ᶠᴴᴰ
 
-### English (Intl) - Sports (119) (4)
-- DAZN 3 ᴴᴰ
-- Eurosport 4K
-- Kozoom TV ᶠᴴᴰ
-- Voyo Events
+### English (Intl) - Sports (188) (6)
+- DAZN Fast
+- DAZN Rise
+- DP World Tour Golf UK
+- Formula 1 AntenaPlay
+- Marquee Sports Network
+- NHL AntenaPlay
 
-### Hindi - Documentary (20) (1)
+### Hindi - Documentary (15) (1)
 - Travelxp 4K
 
-### Hindi - Entertainment (48) (5)
-- Sony Pal
-- Star Utsav
+### Hindi - Entertainment (45) (2)
 - Zee Comedy Nation ᶠᴴᴰ
-- Zee Dil Se ᶠᴴᴰ
 - Zee Horror Nights ᶠᴴᴰ
 
-### Hindi - General (41) (1)
-- Colors Rishtey
-
-### Hindi - Kids (10) (1)
-- Sony Yay! ᶠᴴᴰ
-
-### Hindi - Movies (36) (8)
-- Colors Cineplex Bollywood
-- Colors Cineplex Superhits
+### Hindi - Movies (28) (4)
 - Goldmines 2
 - Goldmines Bollywood
 - Shemaroo Filmi Gaane ᶠᴴᴰ
-- Sony Wah
-- Star Utsav Movies
 - Zee Cine Classic ᶠᴴᴰ
 
-### Hindi - Music (21) (2)
-- Andy Haryana
-- Vision Beats ᴴᴰ
-
-### Hindi - News (117) (6)
-- ATN Samachar ᶠᴴᴰ
-- Bharat Samachar
+### Hindi - News (118) (4)
 - Pratham News
-- Sadhna Plus News ᴴᴰ
+- Sadhna Plus News
 - Sahana News
 - Times Now ᴴᴰ
