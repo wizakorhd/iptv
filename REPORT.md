@@ -1,19 +1,19 @@
 # Playlist health report
 
-_Last built: 2026-12-08 15:17 UTC_
+_Last built: 2026-12-09 16:25 UTC_
 
-- **Total channels:** 2849
-- **Candidates before validation:** 3762 (dropped 913 dead/geo-blocked from build location)
-- **Channels without EPG guide:** 1250
+- **Total channels:** 2816
+- **Candidates before validation:** 3762 (dropped 946 dead/geo-blocked from build location)
+- **Channels without EPG guide:** 859
 - **Channels without a logo:** 0
 
 ## By group
 
 | Group | Channels | File |
 |---|---:|---|
-| Hindi | 333 | `playlist-hindi.m3u` |
+| Hindi | 332 | `playlist-hindi.m3u` |
 | English (India) | 34 | `playlist-english-india.m3u` |
-| English (Intl) | 2467 | `playlist-english-intl.m3u` |
+| English (Intl) | 2435 | `playlist-english-intl.m3u` |
 | Anime | 15 | `playlist-anime.m3u` |
 
 ## Sub-groups
@@ -26,21 +26,21 @@ _Last built: 2026-12-08 15:17 UTC_
 | English (India) - General | 11 |
 | English (India) - Movies | 4 |
 | English (India) - News | 28 |
-| English (Intl) - Comedy | 95 |
+| English (Intl) - Comedy | 93 |
 | English (Intl) - Crime | 32 |
-| English (Intl) - Documentary | 283 |
-| English (Intl) - Entertainment | 346 |
-| English (Intl) - Food & Travel | 108 |
-| English (Intl) - General | 214 |
-| English (Intl) - Horror | 34 |
-| English (Intl) - Kids | 167 |
-| English (Intl) - Movies | 328 |
-| English (Intl) - Music | 203 |
-| English (Intl) - News | 260 |
-| English (Intl) - Reality | 38 |
+| English (Intl) - Documentary | 282 |
+| English (Intl) - Entertainment | 341 |
+| English (Intl) - Food & Travel | 105 |
+| English (Intl) - General | 213 |
+| English (Intl) - Horror | 33 |
+| English (Intl) - Kids | 162 |
+| English (Intl) - Movies | 325 |
+| English (Intl) - Music | 202 |
+| English (Intl) - News | 255 |
+| English (Intl) - Reality | 39 |
 | English (Intl) - Sci-Fi | 8 |
 | English (Intl) - Series | 146 |
-| English (Intl) - Sports | 202 |
+| English (Intl) - Sports | 196 |
 | Hindi - Documentary | 19 |
 | Hindi - Entertainment | 47 |
 | Hindi - Food & Travel | 16 |
@@ -49,6 +49,6 @@ _Last built: 2026-12-08 15:17 UTC_
 | Hindi - Movies | 33 |
 | Hindi - Music | 22 |
 | Hindi - News | 123 |
-| Hindi - Sports | 8 |
+| Hindi - Sports | 7 |
 | Korean | 3 |
 
