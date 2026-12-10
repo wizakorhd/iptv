@@ -26,10 +26,10 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-zeebihar-xiaomi/pl
 #EXTINF:-1 tvg-id="zee-tv" tvg-chno="9" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png" group-title="English (India) - General (11)" resolution="fhd" subs="1",Zee TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36
 https://8b6cb728.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1plZVRWSERVS0dlcm1hbnlfSExT/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=drama%2Csoap-opera&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.241.209.4&ads.market=at&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=zee-tv_at&ads.rtv_content_id=7425&ads.rtv_content_language=de&ads.rtvid=271863&ads.streaming_id=e812689f-2c53-4678-a7b6-967d0480ed31&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=2121
-#EXTINF:-1 tvg-id="bollywood4u" tvg-chno="10" tvg-logo="https://raw.githubusercontent.com/wizakorhd/iptv/main/docs/logos/genre/movies.png" group-title="English (India) - Movies (4)" resolution="fhd",Bollywood 4U
+#EXTINF:-1 tvg-id="bollywood4u" tvg-chno="10" tvg-logo="https://raw.githubusercontent.com/wizakorhd/iptv/main/docs/logos/genre/movies.png" group-title="English (India) - Movies (3)" resolution="fhd",Bollywood 4U
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36
 https://streams2.sofast.tv/ptnr-whaletv/title-BOLLYWOOD-4U-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f89681f7-77ad-4107-aff3-74c8a14a0ad6/manifest.m3u8?ads.tag_id=148544&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.ic=IAB1&ads.url=&ads.channel_name=Bollywood+4U&ads.wtv_channel_id=0545&ads.content_id=&ads.content_genre=Movies+and+Series&ads.content_title=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.language=&ads.content_len=&ads.rating=12%2B&ads.content_producer_name=SoFast_SoFast_Bollywood4U&ads.content_categories=IAB19-29%2CIAB1-5&ads.content_custom_1_param=SoFast&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tv_language=&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.device_model=&ads.tv_model=&ads.gdpr=0&ads.gdpr_consent=&ads.did=56c9fa8b-52ac-4810-af9d-bff4cdee0a72&ads.dnt=0&ads.lmt=&ads.coppa=0&ads.us_privacy=1YNN&ads.min_dur=5&ads.max_dur=30&ads.sid=56c9fa8b-52ac-4810-af9d-bff4cdee0a72&ads.h=&ads.w=&ads.placement=1&ads.ap=1&ads.mute=0&ads.skip=0
-#EXTINF:-1 tvg-id="apsat-kogantvplus-shemaroobollywood" tvg-chno="11" tvg-logo="https://c.kmpr.in/assets/tv_channels_150/7355.jpg" group-title="English (India) - Movies (4)" resolution="fhd" subs="1",Shemaroo Bollywood
+#EXTINF:-1 tvg-id="apsat-kogantvplus-shemaroobollywood" tvg-chno="11" tvg-logo="https://c.kmpr.in/assets/tv_channels_150/7355.jpg" group-title="English (India) - Movies (3)" resolution="fhd" subs="1",Shemaroo Bollywood
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36
 https://amg00864-amg00864c4-amgplt0637.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00864-amg00864c4-amgplt0637/playlist.m3u8?ads.network_name=shemaroo&ads.coppa=Replace_Me&ads.channel_name=shemaroobollywood&ads.did=Replace_Me&ads.age=Replace_Me&ads.ifa_type=Replace_Me&ads.language=Replace_Me&ads.us_privacy=Replace_Me&ads.lmt=Replace_Me&ads.ip=Replace_Me&ads.timezone=Replace_Me&ads.gpp_sid=Replace_Me&ads.dnt=Replace_Me&ads.cb=Replace_Me&ads.gpp=Replace_Me&ads.gender=Replace_Me&ads.app_bundle=Replace_Me&ads.gdpr=Replace_Me&ads.ifa=Replace_Me&ads.h=Replace_Me&ads.app_name=Replace_Me&ads.gdpr_consent=Replace_Me&ads.region=Replace_Me&ads.genre=Replace_Me&ads.ua=Replace_Me&ads.app_store_url=Replace_Me&ads.country=Replace_Me&ads.url=Replace_Me&ads.pod_max_dur=Replace_Me&ads.w=Replace_Me
 #EXTINF:-1 tvg-id="apsat-vidaa-news18international" tvg-chno="12" tvg-logo="https://raw.githubusercontent.com/wizakorhd/iptv/main/docs/logos/genre/news.png" group-title="English (India) - News (28)" resolution="fhd",News 18 International
@@ -254,7 +254,7 @@ https://live.castmaxcloud.com/live/hstv.m3u8
 #EXTINF:-1 tvg-id="JanTV.in" tvg-chno="114" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JAN_TV/images/LOGO_HD/image.png" group-title="Hindi - General (41)" resolution="sd",Jan TV
 https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8
 #EXTINF:-1 tvg-id="Mh1Prime.in" tvg-chno="115" tvg-logo="https://raw.githubusercontent.com/wizakorhd/iptv/main/docs/logos/genre/general.png" group-title="Hindi - General (41)" resolution="hd",Mh 1 Prime
-https://mumt04.tangotv.in/m18aqlK4MHONE/index.m3u8
+https://streams.tangotv.in/MHONE/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="Network10.in" tvg-chno="116" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NETWORK_10/images/LOGO_HD/image.png" group-title="Hindi - General (41)" resolution="hd",Network 10 ᴴᴰ
 https://mumbai-edge.smartplaytv.in/Network10/index.m3u8
 #EXTINF:-1 tvg-id="News11.in" tvg-chno="117" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News-11-Bharat-logo_2000_X_1125_Transpharent.png" group-title="Hindi - General (41)" resolution="sd",News 11
@@ -274,8 +274,8 @@ https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8
 #EXTINF:-1 tvg-id="SansadTV2.in" tvg-chno="123" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANSAD2_HINDI_2000_X_1125_Transpharent.png" group-title="Hindi - General (41)" resolution="sd",Sansad TV 2
 https://cdn.pishow.tv/ott/live/39/master.m3u8
-#EXTINF:-1 tvg-id="SantvaniChannel.in" tvg-chno="124" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANTVANI/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - General (41)" resolution="fhd",Santvani Channel ᴴᴰ
-https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="SantvaniChannel.in" tvg-chno="124" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANTVANI/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - General (41)" resolution="sd",Santvani Channel
+https://d1msejlow1t3l4.cloudfront.net/fta/santwani/playlist.m3u8
 #EXTINF:-1 tvg-id="SarvDharmSangam.in" tvg-chno="125" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SARV_DHARAM_SANGAM/images/LOGO_HD/image.png" group-title="Hindi - General (41)" resolution="sd",Sarv Dharm Sangam
 https://d1msejlow1t3l4.cloudfront.net/fta/sarvdharmsangam/playlist.m3u8
 #EXTINF:-1 tvg-id="SharnamTV.in" tvg-chno="126" tvg-logo="https://papaji.freetvindia.com/media/channels/SarnamTV.png" group-title="Hindi - General (41)" resolution="sd",Sharnam TV
@@ -444,280 +444,285 @@ http://a-edge.bliscdn.com/Visionbeats/index.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-chno="202" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/TIMESPLAY/LIVECHANNEL/6904ba4039f3b175376a61de/images/LOGO_HD/LOGO_HD_KN-eM9VvQ_ZoomTV1_1.png" group-title="Hindi - Music (22)" resolution="hd",Zoom ᴴᴰ
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1 tvg-id="AajKiKhabar.in" tvg-chno="203" tvg-logo="https://m.media-amazon.com/images/I/71q8sOMPwHL.png" group-title="Hindi - News (123)" resolution="fhd",Aaj Ki Khabar ᶠᴴᴰ
+#EXTINF:-1 tvg-id="AajKiKhabar.in" tvg-chno="203" tvg-logo="https://m.media-amazon.com/images/I/71q8sOMPwHL.png" group-title="Hindi - News (124)" resolution="fhd",Aaj Ki Khabar ᶠᴴᴰ
 https://stream.ottlive.co.in/aajkikhabar/index.m3u8
-#EXTINF:-1 tvg-id="AajTak.in" tvg-chno="204" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="hd",Aaj Tak ᴴᴰ
+#EXTINF:-1 tvg-id="AajTak.in" tvg-chno="204" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="hd",Aaj Tak ᴴᴰ
 https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8
-#EXTINF:-1 tvg-id="ABCNews.in" tvg-chno="205" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png" group-title="Hindi - News (123)" resolution="hd",ABC News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="ABCNews.in" tvg-chno="205" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png" group-title="Hindi - News (124)" resolution="hd",ABC News ᶠᴴᴰ
 https://stream.ottlive.co.in/abcnews/index.m3u8
-#EXTINF:-1 tvg-id="ABPGanga.in" tvg-chno="206" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698920bac4421ebc533666/images/logo_20231219_183752_65.png" group-title="Hindi - News (123)" resolution="fhd",ABP Ganga ᶠᴴᴰ
+#EXTINF:-1 tvg-id="ABPGanga.in" tvg-chno="206" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698920bac4421ebc533666/images/logo_20231219_183752_65.png" group-title="Hindi - News (124)" resolution="fhd",ABP Ganga ᶠᴴᴰ
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
-#EXTINF:-1 tvg-id="ABPNews.in" tvg-chno="207" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ABP_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",ABP News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="ABPNews.in" tvg-chno="207" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ABP_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",ABP News ᶠᴴᴰ
 https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
-#EXTINF:-1 tvg-id="ANBNews.in" tvg-chno="208" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANB_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",ANB News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="ANBNews.in" tvg-chno="208" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANB_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="hd",ANB News ᶠᴴᴰ
 https://stream.ottlive.co.in/anb/index.m3u8
-#EXTINF:-1 tvg-id="APN.in" tvg-chno="209" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/APN.png" group-title="Hindi - News (123)" resolution="sd",APN
+#EXTINF:-1 tvg-id="APN.in" tvg-chno="209" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/APN.png" group-title="Hindi - News (124)" resolution="sd",APN
 https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
-#EXTINF:-1 tvg-id="ArgusNews.in" tvg-chno="210" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ARGUS/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="sd",Argus News
+#EXTINF:-1 tvg-id="ArgusNews.in" tvg-chno="210" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ARGUS/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="sd",Argus News
 https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8
-#EXTINF:-1 tvg-id="AsianNews.in" tvg-chno="211" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Asian_News.png" group-title="Hindi - News (123)" resolution="fhd",Asian News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="AsianNews.in" tvg-chno="211" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Asian_News.png" group-title="Hindi - News (124)" resolution="fhd",Asian News ᶠᴴᴰ
 https://stream.ottlive.co.in/asiannews/index.m3u8
-#EXTINF:-1 tvg-id="AwaazIndiaTV.in" tvg-chno="212" tvg-logo="https://i.ytimg.com/vi/8BzmlfZm2xU/hqdefault.jpg" group-title="Hindi - News (123)",Awaaz India TV ᴴᴰ
+#EXTINF:-1 tvg-id="AwaazIndiaTV.in" tvg-chno="212" tvg-logo="https://i.ytimg.com/vi/8BzmlfZm2xU/hqdefault.jpg" group-title="Hindi - News (124)",Awaaz India TV ᴴᴰ
 https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
-#EXTINF:-1 tvg-id="BansalNews.in" tvg-chno="213" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BANSAL_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="sd",Bansal News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="BansalNews.in" tvg-chno="213" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BANSAL_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="sd",Bansal News ᶠᴴᴰ
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8
-#EXTINF:-1 tvg-id="BharatAtoZ.in" tvg-chno="214" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png" group-title="Hindi - News (123)" resolution="hd",Bharat AtoZ ᴴᴰ
+#EXTINF:-1 tvg-id="BharatAtoZ.in" tvg-chno="214" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png" group-title="Hindi - News (124)" resolution="hd",Bharat AtoZ ᴴᴰ
 https://live.ekamraott.com/4tv/bharata2z/index.m3u8
-#EXTINF:-1 tvg-id="BharatSamachar.in" tvg-chno="215" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_SAMACHAR/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="hd",Bharat Samachar
+#EXTINF:-1 tvg-id="BharatSamachar.in" tvg-chno="215" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_SAMACHAR/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="hd",Bharat Samachar
 https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8
-#EXTINF:-1 tvg-id="Bharat24.in" tvg-chno="216" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_24/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",Bharat24 ᶠᴴᴰ
+#EXTINF:-1 tvg-id="Bharat24.in" tvg-chno="216" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_24/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",Bharat24 ᶠᴴᴰ
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
-#EXTINF:-1 tvg-id="BSTV.in" tvg-chno="217" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png" group-title="Hindi - News (123)" resolution="hd",BSTV ᴴᴰ
+#EXTINF:-1 tvg-id="BSTV.in" tvg-chno="217" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png" group-title="Hindi - News (124)" resolution="hd",BSTV ᴴᴰ
 https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="C10.in" tvg-chno="218" tvg-logo="https://papaji.freetvindia.com/media/channels/C-10.png" group-title="Hindi - News (123)" resolution="hd",C-10
+#EXTINF:-1 tvg-id="C10.in" tvg-chno="218" tvg-logo="https://papaji.freetvindia.com/media/channels/C-10.png" group-title="Hindi - News (124)" resolution="hd",C-10
 https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="CNBCAwaaz.in" tvg-chno="219" tvg-logo="https://www.cnbctv18.com/static/images/cnbc-new-logo/cnbc-awaaz-livetv.svg" group-title="Hindi - News (123)" resolution="fhd",CNBC Awaaz ᶠᴴᴰ
+#EXTINF:-1 tvg-id="CNBCAwaaz.in" tvg-chno="219" tvg-logo="https://www.cnbctv18.com/static/images/cnbc-new-logo/cnbc-awaaz-livetv.svg" group-title="Hindi - News (124)" resolution="fhd",CNBC Awaaz ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="CnewsBharat.in" tvg-chno="220" tvg-logo="https://raw.githubusercontent.com/satish-kumar07/iptv-channel-logos/refs/heads/main/Cnews%20Bharat.png" group-title="Hindi - News (123)" resolution="hd",Cnews Bharat ᴴᴰ
+#EXTINF:-1 tvg-id="CnewsBharat.in" tvg-chno="220" tvg-logo="https://raw.githubusercontent.com/satish-kumar07/iptv-channel-logos/refs/heads/main/Cnews%20Bharat.png" group-title="Hindi - News (124)" resolution="hd",Cnews Bharat ᴴᴰ
 https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="DDNews.in" tvg-chno="221" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_NEWS_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (123)" resolution="hd",DD News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="DDNews.in" tvg-chno="221" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_NEWS_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (124)" resolution="hd",DD News ᶠᴴᴰ
 https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
-#EXTINF:-1 tvg-id="DNN.in" tvg-chno="222" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DNN.png" group-title="Hindi - News (123)" resolution="sd",DNN
+#EXTINF:-1 tvg-id="DNN.in" tvg-chno="222" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DNN.png" group-title="Hindi - News (124)" resolution="sd",DNN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/592/master.m3u8
-#EXTINF:-1 tvg-id="FirstIndiaNews.in" tvg-chno="223" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="sd",First India News
+#EXTINF:-1 tvg-id="FirstIndiaNews.in" tvg-chno="223" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="sd",First India News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/596/master.m3u8
-#EXTINF:-1 tvg-id="GlobalIndia.in" tvg-chno="224" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Global_India.png" group-title="Hindi - News (123)" resolution="hd",Global India ᴴᴰ
+#EXTINF:-1 tvg-id="GlobalIndia.in" tvg-chno="224" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Global_India.png" group-title="Hindi - News (124)" resolution="hd",Global India ᴴᴰ
 https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8
-#EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-chno="225" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",Good News Today ᶠᴴᴰ
+#EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-chno="225" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",Good News Today ᶠᴴᴰ
 https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
-#EXTINF:-1 tvg-id="HarKhabar.in" tvg-chno="226" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (123)" resolution="hd",Har Khabar
+#EXTINF:-1 tvg-id="HarKhabar.in" tvg-chno="226" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (124)" resolution="hd",Har Khabar
 https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="HindiKhabar.in" tvg-chno="227" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/MWTV/LIVECHANNEL/67c6bdd3f535f27a46614325/images/LOGO/LOGO_GfMwYarJQ_257.webp" group-title="Hindi - News (123)" resolution="fhd",Hindi Khabar ᶠᴴᴰ
+#EXTINF:-1 tvg-id="HindiKhabar.in" tvg-chno="227" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/MWTV/LIVECHANNEL/67c6bdd3f535f27a46614325/images/LOGO/LOGO_GfMwYarJQ_257.webp" group-title="Hindi - News (124)" resolution="fhd",Hindi Khabar ᶠᴴᴰ
 https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8
-#EXTINF:-1 tvg-id="HNN24x7.in" tvg-chno="228" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/HNN_2000_X_1125_Transpharent.png" group-title="Hindi - News (123)" resolution="hd",HNN 24x7
+#EXTINF:-1 tvg-id="HNN24x7.in" tvg-chno="228" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/HNN_2000_X_1125_Transpharent.png" group-title="Hindi - News (124)" resolution="hd",HNN 24x7
 https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8
-#EXTINF:-1 tvg-id="IBC24.in" tvg-chno="229" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/MWTV/LIVECHANNEL/67c6c102faa3273c5c389690/images/LOGO/LOGO_b_CWccs5n_IBC24-(2).png" group-title="Hindi - News (123)" resolution="fhd",IBC 24 ᶠᴴᴰ
+#EXTINF:-1 tvg-id="IBC24.in" tvg-chno="229" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/MWTV/LIVECHANNEL/67c6c102faa3273c5c389690/images/LOGO/LOGO_b_CWccs5n_IBC24-(2).png" group-title="Hindi - News (124)" resolution="fhd",IBC 24 ᶠᴴᴰ
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
-#EXTINF:-1 tvg-id="IN24News.in" tvg-chno="230" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/in24news.png" group-title="Hindi - News (123)" resolution="fhd",IN 24 News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="IN24News.in" tvg-chno="230" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/in24news.png" group-title="Hindi - News (124)" resolution="fhd",IN 24 News ᶠᴴᴰ
 https://stream.ottlive.co.in/in24news/index.m3u8
-#EXTINF:-1 tvg-id="Ind24.in" tvg-chno="231" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/IND_24.png" group-title="Hindi - News (123)" resolution="sd",Ind 24 ᴴᴰ
+#EXTINF:-1 tvg-id="Ind24.in" tvg-chno="231" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/IND_24.png" group-title="Hindi - News (124)" resolution="sd",Ind 24 ᴴᴰ
 https://livestream.jswk.online/ind24/live/index.m3u8
-#EXTINF:-1 tvg-id="IN4000007M9" tvg-chno="232" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000007M9_20260623T015101SQUARE.png" group-title="Hindi - News (123)" resolution="fhd",India Daily 24x7
+#EXTINF:-1 tvg-id="IN4000007M9" tvg-chno="232" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000007M9_20260623T015101SQUARE.png" group-title="Hindi - News (124)" resolution="fhd",India Daily 24x7
 https://jmp2.uk/stvp-IN4000007M9
-#EXTINF:-1 tvg-id="IndiaDailyLive.in" tvg-chno="233" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/IndiaDaily24x7_2025_transparent.png" group-title="Hindi - News (123)" resolution="fhd",India Daily Live ᶠᴴᴰ
+#EXTINF:-1 tvg-id="IndiaDailyLive.in" tvg-chno="233" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/IndiaDaily24x7_2025_transparent.png" group-title="Hindi - News (124)" resolution="fhd",India Daily Live ᶠᴴᴰ
 https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
-#EXTINF:-1 tvg-id="IndiaNews.in" tvg-chno="234" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News.png" group-title="Hindi - News (123)" resolution="sd",India News
+#EXTINF:-1 tvg-id="IndiaNews.in" tvg-chno="234" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News.png" group-title="Hindi - News (124)" resolution="sd",India News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/297/master.m3u8
-#EXTINF:-1 tvg-id="IndiaNewsHaryana.in" tvg-chno="235" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News%20Haryana.png" group-title="Hindi - News (123)" resolution="sd",India News Haryana
+#EXTINF:-1 tvg-id="IndiaNewsHaryana.in" tvg-chno="235" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News%20Haryana.png" group-title="Hindi - News (124)" resolution="sd",India News Haryana
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/590/master.m3u8
-#EXTINF:-1 tvg-id="IndiaNewsMadhyaPradeshChhattisgarh.in" tvg-chno="236" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News%20MP%20CH.png" group-title="Hindi - News (123)" resolution="sd",India News Madhya Pradesh/Chhattisgarh
+#EXTINF:-1 tvg-id="IndiaNewsMadhyaPradeshChhattisgarh.in" tvg-chno="236" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News%20MP%20CH.png" group-title="Hindi - News (124)" resolution="sd",India News Madhya Pradesh/Chhattisgarh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/600/master.m3u8
-#EXTINF:-1 tvg-id="IndiaNewsRajasthan.in" tvg-chno="237" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News%20Rajasthan.png" group-title="Hindi - News (123)" resolution="sd",India News Rajasthan
+#EXTINF:-1 tvg-id="IndiaNewsRajasthan.in" tvg-chno="237" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News%20Rajasthan.png" group-title="Hindi - News (124)" resolution="sd",India News Rajasthan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/601/master.m3u8
-#EXTINF:-1 tvg-id="IndiaNewsUttarPradesh.in" tvg-chno="238" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_UP.png" group-title="Hindi - News (123)" resolution="sd",India News Uttar Pradesh
+#EXTINF:-1 tvg-id="IndiaNewsUttarPradesh.in" tvg-chno="238" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_UP.png" group-title="Hindi - News (124)" resolution="sd",India News Uttar Pradesh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/304/master.m3u8
-#EXTINF:-1 tvg-id="IndiaTV.in" tvg-chno="239" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",India TV ᶠᴴᴰ
+#EXTINF:-1 tvg-id="IndiaTV.in" tvg-chno="239" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",India TV ᶠᴴᴰ
 https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8
-#EXTINF:-1 tvg-id="IndiaTVSpeedNews.in" tvg-chno="240" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",India TV Speed News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="IndiaTVSpeedNews.in" tvg-chno="240" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",India TV Speed News ᶠᴴᴰ
 https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
-#EXTINF:-1 tvg-id="IndiaVoice.in" tvg-chno="241" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_Voice.png" group-title="Hindi - News (123)" resolution="sd",India Voice
+#EXTINF:-1 tvg-id="IndiaVoice.in" tvg-chno="241" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_Voice.png" group-title="Hindi - News (124)" resolution="sd",India Voice
 https://d1msejlow1t3l4.cloudfront.net/fta/indiavoice/playlist.m3u8
-#EXTINF:-1 tvg-id="INH24x7.in" tvg-chno="242" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INH_24X7/images/LOGO_HD/image.png" group-title="Hindi - News (123)",INH 24x7
+#EXTINF:-1 tvg-id="INH24x7.in" tvg-chno="242" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INH_24X7/images/LOGO_HD/image.png" group-title="Hindi - News (124)",INH 24x7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/99/99_0.m3u8
-#EXTINF:-1 tvg-id="JantaTV.in" tvg-chno="243" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png" group-title="Hindi - News (123)",Janta TV
+#EXTINF:-1 tvg-id="JantaTV.in" tvg-chno="243" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png" group-title="Hindi - News (124)",Janta TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/106/106_0.m3u8
-#EXTINF:-1 tvg-id="JantantraTV.in" tvg-chno="244" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jantantra.png" group-title="Hindi - News (123)" resolution="sd",Jantantra TV
+#EXTINF:-1 tvg-id="JantantraTV.in" tvg-chno="244" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jantantra.png" group-title="Hindi - News (124)" resolution="sd",Jantantra TV
 https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
-#EXTINF:-1 tvg-id="JK24x7News.in" tvg-chno="245" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/JK_24x7_News.png" group-title="Hindi - News (123)" resolution="hd",JK 24x7 News
+#EXTINF:-1 tvg-id="JK24x7News.in" tvg-chno="245" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/JK_24x7_News.png" group-title="Hindi - News (124)" resolution="hd",JK 24x7 News
 https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="KNewsIndia.in" tvg-chno="246" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/K_News_India.png" group-title="Hindi - News (123)",K News India
+#EXTINF:-1 tvg-id="KNewsIndia.in" tvg-chno="246" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/K_News_India.png" group-title="Hindi - News (124)",K News India
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/100/100_0.m3u8
-#EXTINF:-1 tvg-id="Kadak.in" tvg-chno="247" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kadak.png" group-title="Hindi - News (123)" resolution="fhd",Kadak ᶠᴴᴰ
+#EXTINF:-1 tvg-id="Kadak.in" tvg-chno="247" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kadak.png" group-title="Hindi - News (124)" resolution="fhd",Kadak ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="KashishNews.in" tvg-chno="248" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kashish_News.png" group-title="Hindi - News (123)" resolution="sd",Kashish News
+#EXTINF:-1 tvg-id="KashishNews.in" tvg-chno="248" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kashish_News.png" group-title="Hindi - News (124)" resolution="sd",Kashish News
 https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
-#EXTINF:-1 tvg-id="KBCNews.in" tvg-chno="249" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/kbcnews.png" group-title="Hindi - News (123)" resolution="fhd",KBC News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="KBCNews.in" tvg-chno="249" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/kbcnews.png" group-title="Hindi - News (124)" resolution="fhd",KBC News ᶠᴴᴰ
 https://stream.ottlive.co.in/kbcnews/index.m3u8
-#EXTINF:-1 tvg-id="KBPTimes.in" tvg-chno="250" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png" group-title="Hindi - News (123)" resolution="hd",KBP Times ᶠᴴᴰ
+#EXTINF:-1 tvg-id="KBPTimes.in" tvg-chno="250" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png" group-title="Hindi - News (124)" resolution="hd",KBP Times ᶠᴴᴰ
 https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
-#EXTINF:-1 tvg-id="KhabarFast.in" tvg-chno="251" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Khabar_Fast.png" group-title="Hindi - News (123)" resolution="sd",Khabar Fast
+#EXTINF:-1 tvg-id="KhabarFast.in" tvg-chno="251" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Khabar_Fast.png" group-title="Hindi - News (124)" resolution="sd",Khabar Fast
 https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="KhabrainAbhiTak.in" tvg-chno="252" tvg-logo="https://i.imgur.com/LIrolUQ.png" group-title="Hindi - News (123)" resolution="sd",Khabrain Abhi Tak
+#EXTINF:-1 tvg-id="KhabrainAbhiTak.in" tvg-chno="252" tvg-logo="https://i.imgur.com/LIrolUQ.png" group-title="Hindi - News (124)" resolution="sd",Khabrain Abhi Tak
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/308/master.m3u8
-#EXTINF:-1 tvg-id="LiveTimes.in" tvg-chno="253" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png" group-title="Hindi - News (123)" resolution="fhd",Live Times ᴴᴰ
+#EXTINF:-1 tvg-id="LiveTimes.in" tvg-chno="253" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png" group-title="Hindi - News (124)" resolution="fhd",Live Times ᴴᴰ
 https://stream.ottlive.co.in/livetimetv/index.m3u8
-#EXTINF:-1 tvg-id="LokmatBharat.in" tvg-chno="254" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/lokmatbharat.png" group-title="Hindi - News (123)" resolution="fhd",Lokmat Bharat ᶠᴴᴰ
+#EXTINF:-1 tvg-id="LokmatBharat.in" tvg-chno="254" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/lokmatbharat.png" group-title="Hindi - News (124)" resolution="fhd",Lokmat Bharat ᶠᴴᴰ
 https://stream.ottlive.co.in/lokmatbharat/index.m3u8
-#EXTINF:-1 tvg-id="Media9.in" tvg-chno="255" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" group-title="Hindi - News (123)" resolution="fhd",Media9 ᶠᴴᴰ
+#EXTINF:-1 tvg-id="Media9.in" tvg-chno="255" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" group-title="Hindi - News (124)" resolution="fhd",Media9 ᶠᴴᴰ
 https://media9news.akamaized.net/media9/hls/media9tv.m3u8
-#EXTINF:-1 tvg-id="NationNews.in" tvg-chno="256" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png" group-title="Hindi - News (123)" resolution="hd",Nation News ᴴᴰ
+#EXTINF:-1 tvg-id="NationNews.in" tvg-chno="256" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png" group-title="Hindi - News (124)" resolution="hd",Nation News ᴴᴰ
 https://server.playontv.in/nationnews/index.m3u8
-#EXTINF:-1 tvg-id="NaxatraNewsHindi.in" tvg-chno="257" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Naxatra_News_Hindi.png" group-title="Hindi - News (123)" resolution="sd",Naxatra News Hindi
+#EXTINF:-1 tvg-id="NaxatraNewsHindi.in" tvg-chno="257" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Naxatra_News_Hindi.png" group-title="Hindi - News (124)" resolution="sd",Naxatra News Hindi
 https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-chno="258" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",NDTV India ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-chno="258" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",NDTV India ᶠᴴᴰ
 https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
-#EXTINF:-1 tvg-id="NDTVMadhyaPradeshChhattisgarh.in" tvg-chno="259" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MPCG/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",NDTV Madhya Pradesh Chhattisgarh ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NDTVMadhyaPradeshChhattisgarh.in" tvg-chno="259" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MPCG/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",NDTV Madhya Pradesh Chhattisgarh ᶠᴴᴰ
 https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
-#EXTINF:-1 tvg-id="NDTVRajasthan.in" tvg-chno="260" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_RAJASTHAN/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",NDTV Rajasthan ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NDTVRajasthan.in" tvg-chno="260" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_RAJASTHAN/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",NDTV Rajasthan ᶠᴴᴰ
 https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
-#EXTINF:-1 tvg-id="NENews.in" tvg-chno="261" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NE-NEWS-logo_2000_X_1125_Transpharent.png" group-title="Hindi - News (123)" resolution="sd",NE News
+#EXTINF:-1 tvg-id="NENews.in" tvg-chno="261" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NE-NEWS-logo_2000_X_1125_Transpharent.png" group-title="Hindi - News (124)" resolution="sd",NE News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/681/master.m3u8
-#EXTINF:-1 tvg-id="News1India.in" tvg-chno="262" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_1_INDIA/images/LOGO_HD/image.png" group-title="Hindi - News (123)",News 1 India
+#EXTINF:-1 tvg-id="News1India.in" tvg-chno="262" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_1_INDIA/images/LOGO_HD/image.png" group-title="Hindi - News (124)",News 1 India
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/102/102_0.m3u8
-#EXTINF:-1 tvg-id="News21.in" tvg-chno="263" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_21.png" group-title="Hindi - News (123)" resolution="fhd",News 21 ᶠᴴᴰ
+#EXTINF:-1 tvg-id="News21.in" tvg-chno="263" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_21.png" group-title="Hindi - News (124)" resolution="fhd",News 21 ᶠᴴᴰ
 https://stream.ottlive.co.in/news21/index.m3u8
-#EXTINF:-1 tvg-id="News24.in" tvg-chno="264" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",News 24 ᴴᴰ
+#EXTINF:-1 tvg-id="News24.in" tvg-chno="264" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",News 24 ᴴᴰ
 https://stream.ottlive.co.in/news24/index.m3u8
-#EXTINF:-1 tvg-id="News24MPChhattisgarh.in" tvg-chno="265" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24_MPCG/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="sd",News 24 MP & Chhattisgarh
+#EXTINF:-1 tvg-id="News24MPChhattisgarh.in" tvg-chno="265" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24_MPCG/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="sd",News 24 MP & Chhattisgarh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/303/master.m3u8
-#EXTINF:-1 tvg-id="NewsDaily24.in" tvg-chno="266" tvg-logo="https://i.imgur.com/lT8rihP.png" group-title="Hindi - News (123)" resolution="sd",News Daily 24
+#EXTINF:-1 tvg-id="NewsDaily24.in" tvg-chno="266" tvg-logo="https://i.imgur.com/lT8rihP.png" group-title="Hindi - News (124)" resolution="sd",News Daily 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/316/master.m3u8
-#EXTINF:-1 tvg-id="NewsHour.in" tvg-chno="267" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/b83af98cdfd7d995b46178788a835bff.png" group-title="Hindi - News (123)" resolution="hd",News Hour
+#EXTINF:-1 tvg-id="NewsHour.in" tvg-chno="267" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/b83af98cdfd7d995b46178788a835bff.png" group-title="Hindi - News (124)" resolution="hd",News Hour
 https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8
-#EXTINF:-1 tvg-id="NewsIndia24x7.in" tvg-chno="268" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/08.INDIA-24x7(NEWS-HINDI)--2000-x-1125--Transpernt.png" group-title="Hindi - News (123)" resolution="sd",News India 24x7
+#EXTINF:-1 tvg-id="NewsIndia24x7.in" tvg-chno="268" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/08.INDIA-24x7(NEWS-HINDI)--2000-x-1125--Transpernt.png" group-title="Hindi - News (124)" resolution="sd",News India 24x7
 https://cdn.pishow.tv/ott/live/273/master.m3u8
-#EXTINF:-1 tvg-id="NewsLeader.in" tvg-chno="269" tvg-logo="https://img-cdn.publive.online/fit-in/360x280/filters:format(webp)/newsleaderlive/media/agency_attachments/2026/04/15/2026-04-15t100517555z-news-leader-640-480-1-sarvajeet-singh-chauhan-2026-04-15-15-35-17.png" group-title="Hindi - News (123)" resolution="fhd",News Leader
+#EXTINF:-1 tvg-id="NewsLeader.in" tvg-chno="269" tvg-logo="https://img-cdn.publive.online/fit-in/360x280/filters:format(webp)/newsleaderlive/media/agency_attachments/2026/04/15/2026-04-15t100517555z-news-leader-640-480-1-sarvajeet-singh-chauhan-2026-04-15-15-35-17.png" group-title="Hindi - News (124)" resolution="fhd",News Leader
 https://stream.ottlive.co.in/newsleader/index.m3u8
-#EXTINF:-1 tvg-id="NewsNation.in" tvg-chno="270" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation.png" group-title="Hindi - News (123)" resolution="fhd",News Nation ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NewsNation.in" tvg-chno="270" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation.png" group-title="Hindi - News (124)" resolution="fhd",News Nation ᶠᴴᴰ
 https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8
-#EXTINF:-1 tvg-id="NewsNation81.in" tvg-chno="271" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation_81.png" group-title="Hindi - News (123)" resolution="fhd",News Nation 81 ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NewsNation81.in" tvg-chno="271" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation_81.png" group-title="Hindi - News (124)" resolution="fhd",News Nation 81 ᶠᴴᴰ
 https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8
-#EXTINF:-1 tvg-id="IN300085JT" tvg-chno="272" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN300085JT_20260623T015403SQUARE.png" group-title="Hindi - News (123)" resolution="fhd",News State BR JH
+#EXTINF:-1 tvg-id="IN300085JT" tvg-chno="272" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN300085JT_20260623T015403SQUARE.png" group-title="Hindi - News (124)" resolution="fhd",News State BR JH
 https://jmp2.uk/stvp-IN300085JT
-#EXTINF:-1 tvg-id="NewsStateMPCHG.in" tvg-chno="273" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",News State MP & CHG ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NewsStateMPCHG.in" tvg-chno="273" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",News State MP & CHG ᶠᴴᴰ
 https://jmp2.uk/stvp-IN4000012ML
-#EXTINF:-1 tvg-id="IN4000012ML" tvg-chno="274" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000012ML_20260623T015408SQUARE.png" group-title="Hindi - News (123)" resolution="fhd",News State MP CG
+#EXTINF:-1 tvg-id="IN4000012ML" tvg-chno="274" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000012ML_20260623T015408SQUARE.png" group-title="Hindi - News (124)" resolution="fhd",News State MP CG
 https://jmp2.uk/stvp-IN4000012ML
-#EXTINF:-1 tvg-id="IN300083R1" tvg-chno="275" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN300083R1_20260623T015412SQUARE.png" group-title="Hindi - News (123)" resolution="fhd",News State PUN HAR HIM
+#EXTINF:-1 tvg-id="IN300083R1" tvg-chno="275" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN300083R1_20260623T015412SQUARE.png" group-title="Hindi - News (124)" resolution="fhd",News State PUN HAR HIM
 https://jmp2.uk/stvp-IN300083R1
-#EXTINF:-1 tvg-id="NewsStatePunjabHaryanaHimachal.in" tvg-chno="276" tvg-logo="https://raw.githubusercontent.com/wizakorhd/iptv/main/docs/logos/genre/news.png" group-title="Hindi - News (123)" resolution="fhd",News State Punjab Haryana Himachal ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NewsStatePunjabHaryanaHimachal.in" tvg-chno="276" tvg-logo="https://raw.githubusercontent.com/wizakorhd/iptv/main/docs/logos/genre/news.png" group-title="Hindi - News (124)" resolution="fhd",News State Punjab Haryana Himachal ᶠᴴᴰ
 https://jmp2.uk/stvp-IN300083R1
-#EXTINF:-1 tvg-id="NewsStateUPUK.in" tvg-chno="277" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/MWTV/LIVECHANNEL/67c6a354f535f27a4661431d/images/LOGO/LOGO_dDf0wGKYz_News-State-UK-UP1-(3).png" group-title="Hindi - News (123)" resolution="fhd",News State UP & UK ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NewsStateUPUK.in" tvg-chno="277" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/MWTV/LIVECHANNEL/67c6a354f535f27a4661431d/images/LOGO/LOGO_dDf0wGKYz_News-State-UK-UP1-(3).png" group-title="Hindi - News (124)" resolution="fhd",News State UP & UK ᶠᴴᴰ
 https://jmp2.uk/stvp-IN3000846P
-#EXTINF:-1 tvg-id="NewsTVIndia.in" tvg-chno="278" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_TV_India.png" group-title="Hindi - News (123)",News TV India ᴴᴰ
+#EXTINF:-1 tvg-id="NewsTVIndia.in" tvg-chno="278" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_TV_India.png" group-title="Hindi - News (124)",News TV India ᴴᴰ
 https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
-#EXTINF:-1 tvg-id="News18BiharJharkhand.in" tvg-chno="279" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BIHAR_JHARKHAND/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",News18 Bihar Jharkhand ᶠᴴᴰ
+#EXTINF:-1 tvg-id="News18BiharJharkhand.in" tvg-chno="279" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BIHAR_JHARKHAND/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",News18 Bihar Jharkhand ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="News18DelhiNCRJK.in" tvg-chno="280" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png" group-title="Hindi - News (123)" resolution="fhd",News18 Delhi NCR JK ᶠᴴᴰ
+#EXTINF:-1 tvg-id="News18DelhiNCRJK.in" tvg-chno="280" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png" group-title="Hindi - News (124)" resolution="fhd",News18 Delhi NCR JK ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="News18India.in" tvg-chno="281" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",News18 India ᶠᴴᴰ
+#EXTINF:-1 tvg-id="News18India.in" tvg-chno="281" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",News18 India ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="News18MadhyaPradeshChhattisgarh.in" tvg-chno="282" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",News18 Madhya Pradesh/Chhattisgarh ᶠᴴᴰ
+#EXTINF:-1 tvg-id="News18MadhyaPradeshChhattisgarh.in" tvg-chno="282" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",News18 Madhya Pradesh/Chhattisgarh ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="News18PunjabHaryanaHimachal.in" tvg-chno="283" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",News18 Punjab/Haryana/Himachal ᶠᴴᴰ
+#EXTINF:-1 tvg-id="News18PunjabHaryanaHimachal.in" tvg-chno="283" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",News18 Punjab/Haryana/Himachal ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="News18Rajasthan.in" tvg-chno="284" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_RAJASTHAN/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",News18 Rajasthan ᶠᴴᴰ
+#EXTINF:-1 tvg-id="News18Rajasthan.in" tvg-chno="284" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_RAJASTHAN/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",News18 Rajasthan ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="News18UttarPradeshUttarakhand.in" tvg-chno="285" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_UTTAR_PRADESH_UTTARAKHAND/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",News18 Uttar Pradesh Uttarakhand ᶠᴴᴰ
+#EXTINF:-1 tvg-id="News18UttarPradeshUttarakhand.in" tvg-chno="285" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_UTTAR_PRADESH_UTTARAKHAND/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",News18 Uttar Pradesh Uttarakhand ᶠᴴᴰ
 https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="IN2100008VF" tvg-chno="286" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100008VF_20260623T015515SQUARE.png" group-title="Hindi - News (123)" resolution="hd",News24 MP CG
+#EXTINF:-1 tvg-id="IN2100008VF" tvg-chno="286" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100008VF_20260623T015515SQUARE.png" group-title="Hindi - News (124)" resolution="hd",News24 MP CG
 https://jmp2.uk/stvp-IN2100008VF
-#EXTINF:-1 tvg-id="NonStopBharat.in" tvg-chno="287" tvg-logo="https://www.lyngsat.com/logo/tv/nn/nonstop-bharat-in.png" group-title="Hindi - News (123)" resolution="hd",Non Stop Bharat
+#EXTINF:-1 tvg-id="NonStopBharat.in" tvg-chno="287" tvg-logo="https://www.lyngsat.com/logo/tv/nn/nonstop-bharat-in.png" group-title="Hindi - News (124)" resolution="hd",Non Stop Bharat
 https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8
-#EXTINF:-1 tvg-id="NSC9News.in" tvg-chno="288" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nsc9.png" group-title="Hindi - News (123)" resolution="fhd",NSC9 News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="NSC9News.in" tvg-chno="288" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nsc9.png" group-title="Hindi - News (124)" resolution="fhd",NSC9 News ᶠᴴᴰ
 https://legitpro.co.in/nsc9/index.m3u8
-#EXTINF:-1 tvg-id="OnlyBharat.in" tvg-chno="289" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AMV_NETWORK/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="hd",Only Bharat
+#EXTINF:-1 tvg-id="OnlyBharat.in" tvg-chno="289" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AMV_NETWORK/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="hd",Only Bharat
 https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8
-#EXTINF:-1 tvg-id="PrathamNews.in" tvg-chno="290" tvg-logo="https://papaji.freetvindia.com/media/channels/Pratham_news.png" group-title="Hindi - News (123)" resolution="hd",Pratham News
+#EXTINF:-1 tvg-id="PrathamNews.in" tvg-chno="290" tvg-logo="https://papaji.freetvindia.com/media/channels/Pratham_news.png" group-title="Hindi - News (124)" resolution="hd",Pratham News
 https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8
-#EXTINF:-1 tvg-id="PrimeNews.in" tvg-chno="291" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_News.png" group-title="Hindi - News (123)" resolution="fhd",Prime News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="PrimeNews.in" tvg-chno="291" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_News.png" group-title="Hindi - News (124)" resolution="fhd",Prime News ᶠᴴᴰ
 https://stream.ottlive.co.in/primenews/index.m3u8
-#EXTINF:-1 tvg-id="PublicFirst.in" tvg-chno="292" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_First.png" group-title="Hindi - News (123)" resolution="hd",Public First
+#EXTINF:-1 tvg-id="PublicFirst.in" tvg-chno="292" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_First.png" group-title="Hindi - News (124)" resolution="hd",Public First
 https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="Pulse24.in" tvg-chno="293" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png" group-title="Hindi - News (123)" resolution="fhd",Pulse 24 ᶠᴴᴰ
+#EXTINF:-1 tvg-id="Pulse24.in" tvg-chno="293" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png" group-title="Hindi - News (124)" resolution="fhd",Pulse 24 ᶠᴴᴰ
 https://stream.ottlive.co.in/pulse24news/index.m3u8
-#EXTINF:-1 tvg-id="RepublicBharat.in" tvg-chno="294" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_R_BHARAT/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",Republic Bharat ᶠᴴᴰ
+#EXTINF:-1 tvg-id="RepublicBharat.in" tvg-chno="294" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_R_BHARAT/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",Republic Bharat ᶠᴴᴰ
 https://d2lk5u59tns74c.cloudfront.net/out/v1/7e8b490d6b9c4013a3e3e874aa352212/index.m3u8
-#EXTINF:-1 tvg-id="SachBedhadak.in" tvg-chno="295" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sach-Bedhadak_Transparent.png" group-title="Hindi - News (123)" resolution="hd",Sach Bedhadak
+#EXTINF:-1 tvg-id="SachBedhadak.in" tvg-chno="295" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sach-Bedhadak_Transparent.png" group-title="Hindi - News (124)" resolution="hd",Sach Bedhadak
 https://sbnews.nexcdn.online/sbnews/live/index.m3u8
-#EXTINF:-1 tvg-id="SadhnaNewsMadhyaPradeshChhattisgarh.in" tvg-chno="296" tvg-logo="https://i.imgur.com/799WMit.png" group-title="Hindi - News (123)" resolution="hd",Sadhna News Madhya Pradesh/Chhattisgarh
+#EXTINF:-1 tvg-id="SadhnaNewsMadhyaPradeshChhattisgarh.in" tvg-chno="296" tvg-logo="https://i.imgur.com/799WMit.png" group-title="Hindi - News (124)" resolution="hd",Sadhna News Madhya Pradesh/Chhattisgarh
 https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
-#EXTINF:-1 tvg-id="SadhnaPlusNews.in" tvg-chno="297" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadhna_News_Plus.png" group-title="Hindi - News (123)" resolution="hd",Sadhna Plus News
+#EXTINF:-1 tvg-id="SadhnaPlusNews.in" tvg-chno="297" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadhna_News_Plus.png" group-title="Hindi - News (124)" resolution="hd",Sadhna Plus News
 https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8
-#EXTINF:-1 tvg-id="SahanaNews.in" tvg-chno="298" tvg-logo="https://i.imgur.com/3odbJJq.png" group-title="Hindi - News (123)" resolution="hd",Sahana News
+#EXTINF:-1 tvg-id="SahanaNews.in" tvg-chno="298" tvg-logo="https://i.imgur.com/3odbJJq.png" group-title="Hindi - News (124)" resolution="hd",Sahana News
 https://mumt03.tangotv.in/Dsly5z3HSAHANANEWS/index.m3u8
-#EXTINF:-1 tvg-id="SamacharPlus24x7.in" tvg-chno="299" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Samachar-24-Logo_2000_X_1125_Transpharent.png" group-title="Hindi - News (123)" resolution="sd",Samachar Plus 24x7
+#EXTINF:-1 tvg-id="SamacharPlus24x7.in" tvg-chno="299" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Samachar-24-Logo_2000_X_1125_Transpharent.png" group-title="Hindi - News (124)" resolution="sd",Samachar Plus 24x7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/589/master.m3u8
-#EXTINF:-1 tvg-id="SudarshanNews.in" tvg-chno="300" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (123)",Sudarshan News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="STVHaryanaNews.in" tvg-chno="300" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/STV-HARYANA--logo-Transperent.png" group-title="Hindi - News (124)",STV Haryana News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://103.175.73.12:8080/live/607/607_0.m3u8
+#EXTINF:-1 tvg-id="SudarshanNews.in" tvg-chno="301" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (124)",Sudarshan News ᶠᴴᴰ
 https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="SuryaSamachar.in" tvg-chno="301" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Surya_Samachar.png" group-title="Hindi - News (123)" resolution="sd",Surya Samachar
+#EXTINF:-1 tvg-id="SuryaSamachar.in" tvg-chno="302" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Surya_Samachar.png" group-title="Hindi - News (124)" resolution="sd",Surya Samachar
 https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
-#EXTINF:-1 tvg-id="SwadeshNews.in" tvg-chno="302" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swadesh_News.png" group-title="Hindi - News (123)" resolution="sd",Swadesh News ᴴᴰ
+#EXTINF:-1 tvg-id="SwadeshNews.in" tvg-chno="303" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swadesh_News.png" group-title="Hindi - News (124)" resolution="sd",Swadesh News ᴴᴰ
 https://cdn.pishow.tv/ott/live/465/master.m3u8
-#EXTINF:-1 tvg-id="SwarajExpressSMBC.in" tvg-chno="303" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Swaraj%20Express%20SMBC.png" group-title="Hindi - News (123)" resolution="sd",Swaraj Express SMBC ᴴᴰ
+#EXTINF:-1 tvg-id="SwarajExpressSMBC.in" tvg-chno="304" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Swaraj%20Express%20SMBC.png" group-title="Hindi - News (124)" resolution="sd",Swaraj Express SMBC ᴴᴰ
 https://cdn.pishow.tv/ott/live/477/master.m3u8
-#EXTINF:-1 tvg-id="TheBonus.in" tvg-chno="304" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg" group-title="Hindi - News (123)" resolution="fhd",The Bonus ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TheBonus.in" tvg-chno="305" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg" group-title="Hindi - News (124)" resolution="fhd",The Bonus ᶠᴴᴰ
 https://stream.ottlive.co.in/thebonus/index.m3u8
-#EXTINF:-1 tvg-id="TheVoiceTV.in" tvg-chno="305" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/thevoicetv.png" group-title="Hindi - News (123)" resolution="fhd",The Voice TV ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TheVoiceTV.in" tvg-chno="306" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/thevoicetv.png" group-title="Hindi - News (124)" resolution="fhd",The Voice TV ᶠᴴᴰ
 https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
-#EXTINF:-1 tvg-id="TimesNow.in" tvg-chno="306" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/TIMESPLAY/LIVECHANNEL/6904ba3e39f3b175376a61dd/images/LOGO_HD/LOGO_HD_fJ-zWhRuW_TimesNow1_1.png" group-title="Hindi - News (123)" resolution="hd",Times Now ᴴᴰ
+#EXTINF:-1 tvg-id="TimesNow.in" tvg-chno="307" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/TIMESPLAY/LIVECHANNEL/6904ba3e39f3b175376a61dd/images/LOGO_HD/LOGO_HD_fJ-zWhRuW_TimesNow1_1.png" group-title="Hindi - News (124)" resolution="hd",Times Now ᴴᴰ
 #EXTVLCOPT:http-referrer=https://www.timesnownews.com/
 https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8
-#EXTINF:-1 tvg-id="TimesNowNavbharat.in" tvg-chno="307" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/TIMESPLAY/LIVECHANNEL/6904ba4339f3b175376a61e0/images/LOGO_HD/LOGO_HD_asIWhlk80_TimesNowBharat1_1.png" group-title="Hindi - News (123)" resolution="fhd",Times Now Navbharat ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TimesNowNavbharat.in" tvg-chno="308" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/TIMESPLAY/LIVECHANNEL/6904ba4339f3b175376a61e0/images/LOGO_HD/LOGO_HD_asIWhlk80_TimesNowBharat1_1.png" group-title="Hindi - News (124)" resolution="fhd",Times Now Navbharat ᶠᴴᴰ
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8
-#EXTINF:-1 tvg-id="TNPNews.in" tvg-chno="308" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TNP_News.png" group-title="Hindi - News (123)" resolution="hd",TNP News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TNPNews.in" tvg-chno="309" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TNP_News.png" group-title="Hindi - News (124)" resolution="hd",TNP News ᶠᴴᴰ
 https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
-#EXTINF:-1 tvg-id="TV27News.in" tvg-chno="309" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png" group-title="Hindi - News (123)" resolution="fhd",TV27 News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TV27News.in" tvg-chno="310" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png" group-title="Hindi - News (124)" resolution="fhd",TV27 News ᶠᴴᴰ
 https://stream.ottlive.co.in/tv27/index.m3u8
-#EXTINF:-1 tvg-id="TV30India.in" tvg-chno="310" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV30India.png" group-title="Hindi - News (123)",TV30 India ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TV30India.in" tvg-chno="311" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV30India.png" group-title="Hindi - News (124)",TV30 India ᶠᴴᴰ
 https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
-#EXTINF:-1 tvg-id="TV45.in" tvg-chno="311" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png" group-title="Hindi - News (123)" resolution="hd",TV45 ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TV45.in" tvg-chno="312" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png" group-title="Hindi - News (124)" resolution="hd",TV45 ᶠᴴᴰ
 https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
-#EXTINF:-1 tvg-id="TV7Bharat.in" tvg-chno="312" tvg-logo="https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg" group-title="Hindi - News (123)" resolution="fhd",TV7 Bharat ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TV7Bharat.in" tvg-chno="313" tvg-logo="https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg" group-title="Hindi - News (124)" resolution="fhd",TV7 Bharat ᶠᴴᴰ
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8
-#EXTINF:-1 tvg-id="TV7National.in" tvg-chno="313" tvg-logo="https://d3jnkp3lrs2hd5.cloudfront.net/images/100x100/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg" group-title="Hindi - News (123)" resolution="fhd",TV7 National ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TV7National.in" tvg-chno="314" tvg-logo="https://d3jnkp3lrs2hd5.cloudfront.net/images/100x100/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg" group-title="Hindi - News (124)" resolution="fhd",TV7 National ᶠᴴᴰ
 https://stream.ottlive.co.in/tv7national/index.m3u8
-#EXTINF:-1 tvg-id="TV9Bharatvarsh.in" tvg-chno="314" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",TV9 Bharatvarsh ᶠᴴᴰ
+#EXTINF:-1 tvg-id="TV9Bharatvarsh.in" tvg-chno="315" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",TV9 Bharatvarsh ᶠᴴᴰ
 https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
-#EXTINF:-1 tvg-id="TVNNews.in" tvg-chno="315" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg" group-title="Hindi - News (123)" resolution="sd",TVN News
+#EXTINF:-1 tvg-id="TVNNews.in" tvg-chno="316" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg" group-title="Hindi - News (124)" resolution="sd",TVN News
 https://cdn.pishow.tv/ott/live/10010/master.m3u8
-#EXTINF:-1 tvg-id="UPNOW.in" tvg-chno="316" tvg-logo="https://papaji.freetvindia.com/media/channels/Upnow.png" group-title="Hindi - News (123)",UP NOW ᴴᴰ
+#EXTINF:-1 tvg-id="UPNOW.in" tvg-chno="317" tvg-logo="https://papaji.freetvindia.com/media/channels/Upnow.png" group-title="Hindi - News (124)",UP NOW ᴴᴰ
 http://45.122.122.61:8080/UPNOW/video.m3u8
-#EXTINF:-1 tvg-id="VandeBharatNews.in" tvg-chno="317" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png" group-title="Hindi - News (123)" resolution="fhd",Vande Bharat News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="VandeBharatNews.in" tvg-chno="318" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png" group-title="Hindi - News (124)" resolution="fhd",Vande Bharat News ᶠᴴᴰ
 https://stream.ottlive.co.in/vandebharatnews/index.m3u8
-#EXTINF:-1 tvg-id="VistaarNews.in" tvg-chno="318" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISTAAR_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (123)" resolution="fhd",Vistaar News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="VistaarNews.in" tvg-chno="319" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISTAAR_NEWS/images/LOGO_HD/image.png" group-title="Hindi - News (124)" resolution="fhd",Vistaar News ᶠᴴᴰ
 https://stream.ottlive.co.in/vistaartv/index.m3u8
-#EXTINF:-1 tvg-id="ZeeBharat.in" tvg-chno="319" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BHARAT/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (123)" resolution="hd",Zee Bharat ᴴᴰ
+#EXTINF:-1 tvg-id="ZeeBharat.in" tvg-chno="320" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BHARAT/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (124)" resolution="hd",Zee Bharat ᴴᴰ
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
-#EXTINF:-1 tvg-id="ZeeBusiness.in" tvg-chno="320" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/ZEEDIGITAL/LIVECHANNEL/67ed20afb9965350035ecc50/images/LOGO/LOGO_3scYDc5V6_Zbusiness_logo-for-larg.png" group-title="Hindi - News (123)" resolution="hd",Zee Business ᶠᴴᴰ
+#EXTINF:-1 tvg-id="ZeeBusiness.in" tvg-chno="321" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/ZEEDIGITAL/LIVECHANNEL/67ed20afb9965350035ecc50/images/LOGO/LOGO_3scYDc5V6_Zbusiness_logo-for-larg.png" group-title="Hindi - News (124)" resolution="hd",Zee Business ᶠᴴᴰ
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8
-#EXTINF:-1 tvg-id="ZeeDelhiNCRHaryana.in" tvg-chno="321" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_DELHI_NCR_HARYANA/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (123)" resolution="hd",Zee Delhi NCR Haryana ᴴᴰ
+#EXTINF:-1 tvg-id="ZeeDelhiNCRHaryana.in" tvg-chno="322" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_DELHI_NCR_HARYANA/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (124)" resolution="hd",Zee Delhi NCR Haryana ᴴᴰ
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8
-#EXTINF:-1 tvg-id="ZeeMadhyaPradeshChhattisgarh.in" tvg-chno="322" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (123)" resolution="hd",Zee Madhya Pradesh Chhattisgarh ᴴᴰ
+#EXTINF:-1 tvg-id="ZeeMadhyaPradeshChhattisgarh.in" tvg-chno="323" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (124)" resolution="hd",Zee Madhya Pradesh Chhattisgarh ᴴᴰ
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
-#EXTINF:-1 tvg-id="ZeeNews.in" tvg-chno="323" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_NEWS/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (123)",Zee News ᶠᴴᴰ
+#EXTINF:-1 tvg-id="ZeeNews.in" tvg-chno="324" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_NEWS/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (124)",Zee News ᶠᴴᴰ
 https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
-#EXTINF:-1 tvg-id="ZeeRajasthan.in" tvg-chno="324" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_RAJASTHAN_NEWS/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (123)" resolution="hd",Zee Rajasthan ᴴᴰ
+#EXTINF:-1 tvg-id="ZeeRajasthan.in" tvg-chno="325" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_RAJASTHAN_NEWS/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (124)" resolution="hd",Zee Rajasthan ᴴᴰ
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
-#EXTINF:-1 tvg-id="ZeeUttarPradeshUttarakhand.in" tvg-chno="325" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_UTTAR_PRADESH_UTTARAKHAND/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (123)",Zee Uttar Pradesh/Uttarakhand ᴴᴰ
+#EXTINF:-1 tvg-id="ZeeUttarPradeshUttarakhand.in" tvg-chno="326" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_UTTAR_PRADESH_UTTARAKHAND/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - News (124)",Zee Uttar Pradesh/Uttarakhand ᴴᴰ
 https://duw35ict5q7th.cloudfront.net/index_3.m3u8
-#EXTINF:-1 tvg-id="DDSports.in" tvg-chno="326" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS/images/LOGO_HD/image.png" group-title="Hindi - Sports (7)" resolution="fhd",DD Sports ᶠᴴᴰ
+#EXTINF:-1 tvg-id="DDSports.in" tvg-chno="327" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS/images/LOGO_HD/image.png" group-title="Hindi - Sports (8)" resolution="fhd",DD Sports ᶠᴴᴰ
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 tvg-id="IN300086YL" tvg-chno="327" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN300086YL_20260623T014859SQUARE.png" group-title="Hindi - Sports (7)" resolution="fhd",Fight TV
+#EXTINF:-1 tvg-id="IN300086YL" tvg-chno="328" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN300086YL_20260623T014859SQUARE.png" group-title="Hindi - Sports (8)" resolution="fhd",Fight TV
 https://jmp2.uk/stvp-IN300086YL
-#EXTINF:-1 tvg-id="IN400057EZ" tvg-chno="328" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400057EZ_20260623T014948SQUARE.png" group-title="Hindi - Sports (7)" resolution="fhd",Golf Network
+#EXTINF:-1 tvg-id="IN400057EZ" tvg-chno="329" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400057EZ_20260623T014948SQUARE.png" group-title="Hindi - Sports (8)" resolution="fhd",Golf Network
 https://jmp2.uk/stvp-IN400057EZ
-#EXTINF:-1 tvg-id="INBD4700014DU" tvg-chno="329" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD4700014DU_20260623T015231SQUARE.png" group-title="Hindi - Sports (7)" resolution="fhd" subs="1",MAVTV Motorsports
+#EXTINF:-1 tvg-id="Kabaddi24x7.in" tvg-chno="330" tvg-logo="https://papaji.freetvindia.com/media/kabaddi_24x7.png" group-title="Hindi - Sports (8)" resolution="hd",Kabaddi 24x7 ᴴᴰ
+https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="INBD4700014DU" tvg-chno="331" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD4700014DU_20260623T015231SQUARE.png" group-title="Hindi - Sports (8)" resolution="fhd" subs="1",MAVTV Motorsports
 https://jmp2.uk/stvp-INBD4700014DU
-#EXTINF:-1 tvg-id="IN3000899C" tvg-chno="330" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3000899C_20260623T015652SQUARE.png" group-title="Hindi - Sports (7)" resolution="fhd",Sports Live
+#EXTINF:-1 tvg-id="IN3000899C" tvg-chno="332" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3000899C_20260623T015652SQUARE.png" group-title="Hindi - Sports (8)" resolution="fhd",Sports Live
 https://jmp2.uk/stvp-IN3000899C
-#EXTINF:-1 tvg-id="StarSportsKhel.in" tvg-chno="331" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - Sports (7)",Star Sports Khel ᶠᴴᴰ
+#EXTINF:-1 tvg-id="StarSportsKhel.in" tvg-chno="333" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi - Sports (8)",Star Sports Khel ᶠᴴᴰ
 http://103.175.73.12:8080/live/151/151_0.m3u8
-#EXTINF:-1 tvg-id="IN2100015RL" tvg-chno="332" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100015RL_20260708T005944SQUARE.png" group-title="Hindi - Sports (7)" resolution="fhd",WedoTV Sports
+#EXTINF:-1 tvg-id="IN2100015RL" tvg-chno="334" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100015RL_20260708T005944SQUARE.png" group-title="Hindi - Sports (8)" resolution="fhd",WedoTV Sports
 https://jmp2.uk/stvp-IN2100015RL
