@@ -1,8 +1,8 @@
 # Status
 
-_Updated: 2026-12-10 18:41 UTC_
+_Updated: 2026-12-11 19:56 UTC_
 
-- **Playlist last refreshed:** 2026-12-09 (1 day(s) ago)
+- **Playlist last refreshed:** 2026-12-09 (2 day(s) ago)
 - Playlist is up to date.
 
 The program guide (`guide.xml.gz`) refreshes daily and is independent of the playlist.
