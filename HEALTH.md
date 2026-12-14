@@ -1,42 +1,52 @@
-_Checked 2026-12-07 17:51 UTC · 2603 channels · 2531 reachable · **72 unreachable**_
+_Checked 2026-12-14 23:52 UTC · 2833 channels · 2741 reachable · **92 unreachable**_
 
 > Probed from the GitHub runner (US region). Geo-restricted streams may appear dead here but still work from the intended region — verify before removing.
 
 ## Unreachable channels
 
-### English (India) - News (26) (3)
+### English (India) - News (28) (3)
 - ET Now Swadesh ᶠᴴᴰ
 - ET Now ᴴᴰ
 - Republic Business
 
-### English (Intl) - Comedy (86) (2)
-- 80s Sitcom
-- Comedie+ ᶠᴴᴰ
-
-### English (Intl) - Crime (32) (1)
+### English (Intl) - Crime (31) (1)
 - REAL CRIME APLHA
 
-### English (Intl) - Documentary (258) (11)
+### English (Intl) - Documentary (283) (19)
 - BX Arts ᴴᴰ
 - BX Culture ᴴᴰ
 - CMAC 2 ᴴᴰ
+- Channel S
+- Da Vinci Asia ᶠᴴᴰ
 - Detroit Channel 22 ᴴᴰ
+- Discovery Channel Southeast Asia ᴴᴰ
 - Docsville
 - HCTV Educational Access Channel
+- History
+- KIIO-LD 10.4
 - LA36 ᶠᴴᴰ
 - Love The Planet [DE]
 - Love The Planet [IT]
 - Monroe Community Media Education Channel
+- National Geographic
 - St Lucie Public Schools
+- Travel Channel
+- Viasat Epic Drama ᶠᴴᴰ
 
-### English (Intl) - Entertainment (304) (1)
-- Western Time
+### English (Intl) - Entertainment (342) (4)
+- Fox
+- People Are Awesome ᶠᴴᴰ
+- Real Crime
+- XPTV2 ᴴᴰ
 
-### English (Intl) - Food & Travel (101) (2)
+### English (Intl) - Food & Travel (108) (3)
 - Pet Club TV
+- The Design Network ᶠᴴᴰ
 - Travel & More",Gusto TV
 
-### English (Intl) - General (193) (10)
+### English (Intl) - General (208) (11)
+- BPTV
+- CGTV ᴴᴰ
 - CMAC 3 ᴴᴰ
 - COStv ᶠᴴᴰ
 - Capital City Connection Montgomery ᶠᴴᴰ
@@ -45,70 +55,78 @@ _Checked 2026-12-07 17:51 UTC · 2603 channels · 2531 reachable · **72 unreach
 - CityTV Whittier ᴴᴰ
 - Detroit Channel 10 ᴴᴰ
 - HCTV Government Channel
-- RCN Noticias
-- Telediario Now
+- Orange Government Access TV ᴴᴰ
 
-### English (Intl) - Horror (33) (1)
-- Scream TV
-
-### English (Intl) - Kids (151) (3)
+### English (Intl) - Kids (169) (7)
+- CBeebies
 - Cartoon
-- Cartoon Network Western Europe ᶠᴴᴰ
+- Cartoonito CEE ᶠᴴᴰ
+- Nick Jr. ᴴᴰ
+- Nicktoons
 - Pop Up ᶠᴴᴰ
+- TeenNick
 
-### English (Intl) - Movies (297) (10)
-- AXN Asia ᴴᴰ
-- Cine Paura
-- Cine Thriller
-- Free Movies +
+### English (Intl) - Movies (329) (10)
+- Box Hits ᴴᴰ
+- FILMBOX+ Action ᴴᴰ
+- FILMBOX+ Comedy ᴴᴰ
+- FILMBOX+ Emotion ᴴᴰ
+- FILMBOX+ Hits ᴴᴰ
 - GREAT! Mystery
-- Mega Cine Tv
 - Wedo Movies Italy
 - wedotv Movies [FI]
 - wedotv Movies [NO]
 - wedotv Movies [SE]
 
-### English (Intl) - Music (185) (3)
+### English (Intl) - Music (206) (4)
+- BOKTV ᴴᴰ
+- Clubland TV
+- HMTV ᴴᴰ
 - Metal.Rocks
-- Power 101.7 FM ᴴᴰ
-- Vantage Xmas
 
-### English (Intl) - News (241) (5)
+### English (Intl) - News (254) (4)
 - BX Inform ᶠᴴᴰ
-- France 24 [FR]
-- Le Monde en 24h
+- DHA ᴴᴰ
 - NW Info 2
 - Payvand TV ᴴᴰ
 
-### English (Intl) - Reality (36) (1)
+### English (Intl) - Reality (39) (1)
 - Hells Kitchen Germany
 
-### English (Intl) - Series (137) (2)
+### English (Intl) - Series (146) (2)
 - Rookie Blue
-- TNT Series Latin America ᶠᴴᴰ
+- XPTV US ᴴᴰ
 
-### English (Intl) - Sports (188) (6)
+### English (Intl) - Sports (203) (7)
 - DAZN Fast
 - DAZN Rise
 - DP World Tour Golf UK
-- Formula 1 AntenaPlay
-- Marquee Sports Network
-- NHL AntenaPlay
+- Eleven Sports 1
+- Eleven Sports 2 ᶠᴴᴰ
+- Eleven Sports 3 ᶠᴴᴰ
+- Eleven Sports 4 ᶠᴴᴰ
 
-### Hindi - Documentary (15) (1)
+### Hindi - Documentary (19) (1)
 - Travelxp 4K
 
-### Hindi - Entertainment (45) (2)
+### Hindi - Entertainment (47) (4)
+- Crime Tak
 - Zee Comedy Nation ᶠᴴᴰ
+- Zee Dil Se ᶠᴴᴰ
 - Zee Horror Nights ᶠᴴᴰ
 
-### Hindi - Movies (28) (4)
+### Hindi - Movies (34) (4)
 - Goldmines 2
 - Goldmines Bollywood
 - Shemaroo Filmi Gaane ᶠᴴᴰ
 - Zee Cine Classic ᶠᴴᴰ
 
-### Hindi - News (118) (4)
+### Hindi - Music (23) (1)
+- Andy Haryana
+
+### Hindi - News (121) (6)
+- Bharat AtoZ ᴴᴰ
+- Bharat Samachar
 - Pratham News
 - Sadhna Plus News
 - Sahana News
