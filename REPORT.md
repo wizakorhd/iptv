@@ -1,19 +1,19 @@
 # Playlist health report
 
-_Last built: 2026-12-14 08:39 UTC_
+_Last built: 2026-12-17 16:55 UTC_
 
-- **Total channels:** 2833
-- **Candidates before validation:** 3779 (dropped 946 dead/geo-blocked from build location)
-- **Channels without EPG guide:** 1396
+- **Total channels:** 2791
+- **Candidates before validation:** 3779 (dropped 988 dead/geo-blocked from build location)
+- **Channels without EPG guide:** 1393
 - **Channels without a logo:** 0
 
 ## By group
 
 | Group | Channels | File |
 |---|---:|---|
-| Hindi | 332 | `playlist-hindi.m3u` |
+| Hindi | 334 | `playlist-hindi.m3u` |
 | English (India) | 34 | `playlist-english-india.m3u` |
-| English (Intl) | 2452 | `playlist-english-intl.m3u` |
+| English (Intl) | 2408 | `playlist-english-intl.m3u` |
 | Anime | 15 | `playlist-anime.m3u` |
 
 ## Sub-groups
@@ -28,19 +28,19 @@ _Last built: 2026-12-14 08:39 UTC_
 | English (India) - News | 28 |
 | English (Intl) - Comedy | 91 |
 | English (Intl) - Crime | 31 |
-| English (Intl) - Documentary | 283 |
-| English (Intl) - Entertainment | 342 |
-| English (Intl) - Food & Travel | 108 |
-| English (Intl) - General | 208 |
-| English (Intl) - Horror | 32 |
-| English (Intl) - Kids | 169 |
-| English (Intl) - Movies | 329 |
+| English (Intl) - Documentary | 275 |
+| English (Intl) - Entertainment | 334 |
+| English (Intl) - Food & Travel | 104 |
+| English (Intl) - General | 213 |
+| English (Intl) - Horror | 31 |
+| English (Intl) - Kids | 162 |
+| English (Intl) - Movies | 321 |
 | English (Intl) - Music | 206 |
 | English (Intl) - News | 254 |
-| English (Intl) - Reality | 39 |
+| English (Intl) - Reality | 38 |
 | English (Intl) - Sci-Fi | 8 |
-| English (Intl) - Series | 146 |
-| English (Intl) - Sports | 203 |
+| English (Intl) - Series | 140 |
+| English (Intl) - Sports | 197 |
 | Hindi - Documentary | 19 |
 | Hindi - Entertainment | 47 |
 | Hindi - Food & Travel | 16 |
@@ -48,7 +48,7 @@ _Last built: 2026-12-14 08:39 UTC_
 | Hindi - Kids | 8 |
 | Hindi - Movies | 34 |
 | Hindi - Music | 23 |
-| Hindi - News | 121 |
+| Hindi - News | 123 |
 | Hindi - Sports | 8 |
 | Korean | 3 |
 
