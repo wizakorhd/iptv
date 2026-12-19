@@ -1,19 +1,19 @@
 # Playlist health report
 
-_Last built: 2026-12-18 17:07 UTC_
+_Last built: 2026-12-19 17:17 UTC_
 
-- **Total channels:** 2741
-- **Candidates before validation:** 3779 (dropped 1038 dead/geo-blocked from build location)
-- **Channels without EPG guide:** 859
+- **Total channels:** 2697
+- **Candidates before validation:** 3779 (dropped 1082 dead/geo-blocked from build location)
+- **Channels without EPG guide:** 872
 - **Channels without a logo:** 0
 
 ## By group
 
 | Group | Channels | File |
 |---|---:|---|
-| Hindi | 333 | `playlist-hindi.m3u` |
+| Hindi | 320 | `playlist-hindi.m3u` |
 | English (India) | 34 | `playlist-english-india.m3u` |
-| English (Intl) | 2359 | `playlist-english-intl.m3u` |
+| English (Intl) | 2328 | `playlist-english-intl.m3u` |
 | Anime | 15 | `playlist-anime.m3u` |
 
 ## Sub-groups
@@ -24,31 +24,31 @@ _Last built: 2026-12-18 17:07 UTC_
 | English (India) - Documentary | 3 |
 | English (India) - Entertainment | 3 |
 | English (India) - General | 11 |
-| English (India) - Movies | 3 |
+| English (India) - Movies | 4 |
 | English (India) - News | 28 |
 | English (Intl) - Comedy | 91 |
 | English (Intl) - Crime | 30 |
-| English (Intl) - Documentary | 271 |
-| English (Intl) - Entertainment | 328 |
-| English (Intl) - Food & Travel | 106 |
-| English (Intl) - General | 211 |
+| English (Intl) - Documentary | 270 |
+| English (Intl) - Entertainment | 329 |
+| English (Intl) - Food & Travel | 103 |
+| English (Intl) - General | 194 |
 | English (Intl) - Horror | 30 |
-| English (Intl) - Kids | 158 |
-| English (Intl) - Movies | 307 |
-| English (Intl) - Music | 203 |
-| English (Intl) - News | 244 |
-| English (Intl) - Reality | 36 |
-| English (Intl) - Sci-Fi | 7 |
-| English (Intl) - Series | 143 |
-| English (Intl) - Sports | 191 |
-| Hindi - Documentary | 19 |
-| Hindi - Entertainment | 47 |
-| Hindi - Food & Travel | 16 |
-| Hindi - General | 41 |
+| English (Intl) - Kids | 164 |
+| English (Intl) - Movies | 298 |
+| English (Intl) - Music | 195 |
+| English (Intl) - News | 247 |
+| English (Intl) - Reality | 34 |
+| English (Intl) - Sci-Fi | 8 |
+| English (Intl) - Series | 140 |
+| English (Intl) - Sports | 192 |
+| Hindi - Documentary | 16 |
+| Hindi - Entertainment | 45 |
+| Hindi - Food & Travel | 13 |
+| Hindi - General | 40 |
 | Hindi - Kids | 8 |
 | Hindi - Movies | 34 |
 | Hindi - Music | 23 |
-| Hindi - News | 123 |
-| Hindi - Sports | 8 |
+| Hindi - News | 119 |
+| Hindi - Sports | 7 |
 | Korean | 3 |
 
