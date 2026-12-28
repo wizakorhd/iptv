@@ -1,41 +1,40 @@
-_Checked 2026-12-21 13:48 UTC · 2851 channels · 2779 reachable · **72 unreachable**_
+_Checked 2026-12-28 15:04 UTC · 2182 channels · 2092 reachable · **90 unreachable**_
 
 > Probed from the GitHub runner (US region). Geo-restricted streams may appear dead here but still work from the intended region — verify before removing.
 
 ## Unreachable channels
 
-### English (India) - News (28) (3)
+### English (India) - News (23) (3)
 - ET Now Swadesh ᶠᴴᴰ
 - ET Now ᴴᴰ
 - Republic Business
 
-### English (Intl) - Crime (30) (1)
-- REAL CRIME APLHA
+### English (Intl) - Comedy (80) (1)
+- HBO Comedy ᶠᴴᴰ
 
-### English (Intl) - Documentary (276) (12)
+### English (Intl) - Documentary (236) (12)
+- American Heroes Channel ᶠᴴᴰ
 - BX Arts ᴴᴰ
 - BX Culture ᴴᴰ
 - CMAC 2 ᴴᴰ
 - Detroit Channel 22 ᴴᴰ
-- Docsville
 - Gillette Public Access Television Channel 189
 - HCTV Educational Access Channel
-- KOCT Channel 19 ᴴᴰ
+- KIIO-LD 10.4
 - LA36 ᶠᴴᴰ
 - Love The Planet [DE]
-- Love The Planet [IT]
+- Oxygen True Crime ᴴᴰ
 - St Lucie Public Schools
 
-### English (Intl) - Entertainment (343) (2)
-- Diva
-- Real Crime
+### English (Intl) - Entertainment (257) (2)
+- BET ᴴᴰ
+- RTNB Divertissement
 
-### English (Intl) - Food & Travel (105) (3)
+### English (Intl) - Food & Travel (80) (2)
 - Pet Club TV
 - The Design Network ᶠᴴᴰ
-- Travel & More",Gusto TV
 
-### English (Intl) - General (205) (14)
+### English (Intl) - General (143) (13)
 - ATL 26
 - BPTV
 - CGTV ᴴᴰ
@@ -49,60 +48,79 @@ _Checked 2026-12-21 13:48 UTC · 2851 channels · 2779 reachable · **72 unreach
 - FGTV
 - Gillette Public Access Television Channel 192
 - HCTV Government Channel
-- Yuma77
 
-### English (Intl) - Kids (179) (2)
-- Cartoon
+### English (Intl) - Horror (20) (1)
+- American Horrors
+
+### English (Intl) - Kids (141) (11)
+- Blippi & Friends ᴴᴰ
+- Cartoon Network ᶠᴴᴰ
+- Disney Channel Scandinavia
+- Freeform
+- Nick Jr. Too
+- Nick Jr. ᶠᴴᴰ
+- Nick Jr. ᶠᴴᴰ
+- Nick Jr. ᶠᴴᴰ
+- Nickelodeon Asia
+- Nicktoons Scandinavia ᶠᴴᴰ
 - Pop Up ᶠᴴᴰ
 
-### English (Intl) - Movies (336) (5)
-- GREAT! Mystery
+### English (Intl) - Movies (230) (8)
+- Cinema One ᴴᴰ
+- FILMBOX+ Hits
+- Showtime 2
+- Showtime Showcase
+- Starz Encore ᶠᴴᴰ
+- Sundance TV ᶠᴴᴰ
+- The Movie Channel ᴴᴰ
 - Wedo Movies Italy
-- wedotv Movies [FI]
-- wedotv Movies [NO]
-- wedotv Movies [SE]
 
-### English (Intl) - Music (206) (1)
+### English (Intl) - Music (166) (4)
 - Metal.Rocks
+- Mezzo ᶠᴴᴰ
+- POP World TV ᴴᴰ
+- Vantage Xmas
 
-### English (Intl) - News (256) (3)
+### English (Intl) - News (189) (5)
 - BX Inform ᶠᴴᴰ
+- CNBC World
 - DHA ᴴᴰ
+- Guardian Talk Radio ᶠᴴᴰ
 - NW Info 2
 
-### English (Intl) - Reality (40) (1)
+### English (Intl) - Reality (28) (2)
 - Hells Kitchen Germany
+- TLC ᶠᴴᴰ
 
-### English (Intl) - Series (147) (1)
+### English (Intl) - Series (130) (1)
 - Rookie Blue
 
-### English (Intl) - Sports (210) (6)
+### English (Intl) - Sports (151) (10)
+- DAZN 1
+- DAZN 3 ᶠᴴᴰ
 - DAZN Fast
 - DAZN Rise
 - DP World Tour Golf UK
-- KTV Sport ᶠᴴᴰ
+- ESPNU ᴴᴰ
+- Premier Sports 1 ᶠᴴᴰ
+- Premier Sports 2 ᴴᴰ
 - beIN Sports 2
 - beIN Sports English 2
 
-### Hindi - Documentary (19) (1)
-- Travelxp 4K
-
-### Hindi - Entertainment (47) (4)
+### Hindi - Entertainment (34) (2)
+- Colors
 - Gangaur TV ᶠᴴᴰ
-- Zee Comedy Nation ᶠᴴᴰ
-- Zee Dil Se ᶠᴴᴰ
-- Zee Horror Nights ᶠᴴᴰ
 
-### Hindi - Movies (34) (4)
+### Hindi - Movies (30) (4)
 - Goldmines 2
 - Goldmines Bollywood
 - Shemaroo Filmi Gaane ᶠᴴᴰ
 - Zee Cine Classic ᶠᴴᴰ
 
-### Hindi - Music (22) (1)
+### Hindi - Music (17) (1)
 - Andy Haryana
 
-### Hindi - News (122) (8)
+### Hindi - News (113) (8)
 - Bharat Samachar
 - HNN 24x7
 - Non Stop Bharat
